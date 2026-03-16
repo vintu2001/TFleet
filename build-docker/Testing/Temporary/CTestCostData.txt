@@ -1,0 +1,7 @@
+TensorTest.CreatesCpuTensor 1 0.0214591
+TensorTest.CpuToCudaAndBack 0 0
+EngineTest.RejectsMissingModel 0 0
+EngineTest.RejectsInvalidMagic 0 0
+MemoryPoolTest.AllocDeallocUpdatesStats 0 0
+NcclCommTest.BuildTimeGuard 1 0.0193612
+---

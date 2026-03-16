@@ -1,0 +1,11 @@
+.git
+.gitignore
+build/
+build-docker/
+cmake-build-*/
+results/
+bench.json
+*.o
+*.so
+*.a
+*.xml

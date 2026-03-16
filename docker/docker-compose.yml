@@ -1,0 +1,40 @@
+version: "3.8"
+
+services:
+  dev:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: builder
+    volumes:
+      - ..:/src
+    working_dir: /src/build
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]
+
+  test:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    entrypoint: ["tensorfleet_tests", "--gtest_output=xml:/results/test.xml"]
+    volumes:
+      - ../results:/results
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]
+
+  bench:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    entrypoint: ["tensorfleet_bench", "--benchmark_format=json"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]

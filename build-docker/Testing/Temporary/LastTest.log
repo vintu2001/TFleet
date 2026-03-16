@@ -1,0 +1,189 @@
+Start testing: Mar 15 04:03 UTC
+----------------------------------------------------------
+1/6 Testing: TensorTest.CreatesCpuTensor
+1/6 Test: TensorTest.CreatesCpuTensor
+Command: "/work/build-docker/tests/tensorfleet_tests" "--gtest_filter=TensorTest.CreatesCpuTensor" "--gtest_also_run_disabled_tests"
+Directory: /work/build-docker/tests
+"TensorTest.CreatesCpuTensor" start time: Mar 15 04:03 UTC
+Output:
+----------------------------------------------------------
+Running main() from /work/build-docker/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TensorTest.CreatesCpuTensor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TensorTest
+[ RUN      ] TensorTest.CreatesCpuTensor
+[       OK ] TensorTest.CreatesCpuTensor (0 ms)
+[----------] 1 test from TensorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"TensorTest.CreatesCpuTensor" end time: Mar 15 04:03 UTC
+"TensorTest.CreatesCpuTensor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/6 Testing: TensorTest.CpuToCudaAndBack
+2/6 Test: TensorTest.CpuToCudaAndBack
+Command: "/work/build-docker/tests/tensorfleet_tests" "--gtest_filter=TensorTest.CpuToCudaAndBack" "--gtest_also_run_disabled_tests"
+Directory: /work/build-docker/tests
+"TensorTest.CpuToCudaAndBack" start time: Mar 15 04:03 UTC
+Output:
+----------------------------------------------------------
+Running main() from /work/build-docker/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TensorTest.CpuToCudaAndBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TensorTest
+[ RUN      ] TensorTest.CpuToCudaAndBack
+/work/tests/test_tensor.cpp:30: Skipped
+CUDA device not available
+
+[  SKIPPED ] TensorTest.CpuToCudaAndBack (1 ms)
+[----------] 1 test from TensorTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] TensorTest.CpuToCudaAndBack
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Pass Reason:
+Skip regular expression found in output. Regex=[\[  SKIPPED \]]
+"TensorTest.CpuToCudaAndBack" end time: Mar 15 04:03 UTC
+"TensorTest.CpuToCudaAndBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: EngineTest.RejectsMissingModel
+3/6 Test: EngineTest.RejectsMissingModel
+Command: "/work/build-docker/tests/tensorfleet_tests" "--gtest_filter=EngineTest.RejectsMissingModel" "--gtest_also_run_disabled_tests"
+Directory: /work/build-docker/tests
+"EngineTest.RejectsMissingModel" start time: Mar 15 04:03 UTC
+Output:
+----------------------------------------------------------
+Running main() from /work/build-docker/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = EngineTest.RejectsMissingModel
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from EngineTest
+[ RUN      ] EngineTest.RejectsMissingModel
+/work/tests/test_engine.cpp:24: Skipped
+CUDA device not available
+
+[  SKIPPED ] EngineTest.RejectsMissingModel (1 ms)
+[----------] 1 test from EngineTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] EngineTest.RejectsMissingModel
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Pass Reason:
+Skip regular expression found in output. Regex=[\[  SKIPPED \]]
+"EngineTest.RejectsMissingModel" end time: Mar 15 04:03 UTC
+"EngineTest.RejectsMissingModel" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/6 Testing: EngineTest.RejectsInvalidMagic
+4/6 Test: EngineTest.RejectsInvalidMagic
+Command: "/work/build-docker/tests/tensorfleet_tests" "--gtest_filter=EngineTest.RejectsInvalidMagic" "--gtest_also_run_disabled_tests"
+Directory: /work/build-docker/tests
+"EngineTest.RejectsInvalidMagic" start time: Mar 15 04:03 UTC
+Output:
+----------------------------------------------------------
+Running main() from /work/build-docker/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = EngineTest.RejectsInvalidMagic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from EngineTest
+[ RUN      ] EngineTest.RejectsInvalidMagic
+/work/tests/test_engine.cpp:34: Skipped
+CUDA device not available
+
+[  SKIPPED ] EngineTest.RejectsInvalidMagic (1 ms)
+[----------] 1 test from EngineTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] EngineTest.RejectsInvalidMagic
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Pass Reason:
+Skip regular expression found in output. Regex=[\[  SKIPPED \]]
+"EngineTest.RejectsInvalidMagic" end time: Mar 15 04:03 UTC
+"EngineTest.RejectsInvalidMagic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/6 Testing: MemoryPoolTest.AllocDeallocUpdatesStats
+5/6 Test: MemoryPoolTest.AllocDeallocUpdatesStats
+Command: "/work/build-docker/tests/tensorfleet_tests" "--gtest_filter=MemoryPoolTest.AllocDeallocUpdatesStats" "--gtest_also_run_disabled_tests"
+Directory: /work/build-docker/tests
+"MemoryPoolTest.AllocDeallocUpdatesStats" start time: Mar 15 04:03 UTC
+Output:
+----------------------------------------------------------
+Running main() from /work/build-docker/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MemoryPoolTest.AllocDeallocUpdatesStats
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MemoryPoolTest
+[ RUN      ] MemoryPoolTest.AllocDeallocUpdatesStats
+/work/tests/test_memory_pool.cu:21: Skipped
+CUDA device not available
+
+[  SKIPPED ] MemoryPoolTest.AllocDeallocUpdatesStats (1 ms)
+[----------] 1 test from MemoryPoolTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] MemoryPoolTest.AllocDeallocUpdatesStats
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Pass Reason:
+Skip regular expression found in output. Regex=[\[  SKIPPED \]]
+"MemoryPoolTest.AllocDeallocUpdatesStats" end time: Mar 15 04:03 UTC
+"MemoryPoolTest.AllocDeallocUpdatesStats" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/6 Testing: NcclCommTest.BuildTimeGuard
+6/6 Test: NcclCommTest.BuildTimeGuard
+Command: "/work/build-docker/tests/tensorfleet_tests" "--gtest_filter=NcclCommTest.BuildTimeGuard" "--gtest_also_run_disabled_tests"
+Directory: /work/build-docker/tests
+"NcclCommTest.BuildTimeGuard" start time: Mar 15 04:03 UTC
+Output:
+----------------------------------------------------------
+Running main() from /work/build-docker/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = NcclCommTest.BuildTimeGuard
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NcclCommTest
+[ RUN      ] NcclCommTest.BuildTimeGuard
+[       OK ] NcclCommTest.BuildTimeGuard (0 ms)
+[----------] 1 test from NcclCommTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"NcclCommTest.BuildTimeGuard" end time: Mar 15 04:03 UTC
+"NcclCommTest.BuildTimeGuard" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Mar 15 04:03 UTC

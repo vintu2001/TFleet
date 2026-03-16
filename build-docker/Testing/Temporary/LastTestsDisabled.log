@@ -1,0 +1,4 @@
+2:TensorTest.CpuToCudaAndBack
+3:EngineTest.RejectsMissingModel
+4:EngineTest.RejectsInvalidMagic
+5:MemoryPoolTest.AllocDeallocUpdatesStats

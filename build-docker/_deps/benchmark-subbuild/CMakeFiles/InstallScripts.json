@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/work/build-docker/_deps/benchmark-subbuild/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

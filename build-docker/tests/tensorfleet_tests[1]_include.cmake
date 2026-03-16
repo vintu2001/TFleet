@@ -1,5 +1,0 @@
-if(EXISTS "/work/build-docker/tests/tensorfleet_tests[1]_tests.cmake")
-  include("/work/build-docker/tests/tensorfleet_tests[1]_tests.cmake")
-else()
-  add_test(tensorfleet_tests_NOT_BUILT tensorfleet_tests_NOT_BUILT)
-endif()

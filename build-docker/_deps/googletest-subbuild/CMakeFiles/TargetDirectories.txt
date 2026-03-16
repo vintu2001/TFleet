@@ -1,3 +1,0 @@
-/work/build-docker/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
-/work/build-docker/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
-/work/build-docker/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

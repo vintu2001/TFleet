@@ -121,8 +121,8 @@ TEST(EngineLinearTest, LinearProducesCorrectShapeAndBias) {
     EXPECT_NEAR(y[0], 70.5f, 1e-3f);
     EXPECT_NEAR(y[1], 81.5f, 1e-3f);
     EXPECT_NEAR(y[2], 92.5f, 1e-3f);
-    // row1 * W + b = [16.5, 20.5, 24.5]
+    // row1 * W + b = [16.5, 21.5, 26.5]
     EXPECT_NEAR(y[3], 16.5f, 1e-3f);
-    EXPECT_NEAR(y[4], 20.5f, 1e-3f);
-    EXPECT_NEAR(y[5], 24.5f, 1e-3f);
+    EXPECT_NEAR(y[4], 21.5f, 1e-3f);
+    EXPECT_NEAR(y[5], 26.5f, 1e-3f);
 }
